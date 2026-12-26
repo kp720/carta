@@ -7,7 +7,15 @@
         <title>Para la más hermosa</title>
         <link rel="stylesheet" href="css/estilo.css">
         <script src="js/script.js" defer></script>
+        <link rel="stylesheet" href="css/magic.css">
+        <script src="js/magic.js" defer></script>
+        <link rel="stylesheet" href="css/fondo.css">
+        <script src="js/reproductor.js" defer></script>
+        <link rel="stylesheet" href="css/boton.css">
     </head>
+    <video id="fondo-video" autoplay muted loop playsinline>
+        <source src="video/fondo.mp4" type="video/mp4">
+    </video>
     <header class="header">
         <h1>Hola querida</h1>
     </header>
@@ -24,10 +32,12 @@
 
         <img src="img/sunflower.png" alt="Gira gira tu calzón" style="width: 10%;" height="10%">
 
-        <p class="section_p"> Tal vez cresca en el futuro... como nuestro amor.</p>
+        <p class="section_p"> Tal vez crezca en el futuro... como nuestro amor.</p>
+
+        <p class="section_p"> Ese error se va a quedar ahi como pueba de que estoy chango :v</p>
 
         <section class="section" id="descarga">
-            <h2>Ha, y aqui esta la imagen del perrito que pediste, no la gran cosa la verdad para el tiempo que te tuve esperando, perdón</h2>
+            <h2>Ha, y aquí esta la imagen del perrito que pediste, no la gran cosa la verdad para el tiempo que te tuve esperando, perdón.</h2>
 
             <img class="descarga_img" src="img/perritogema.jpg" alt="Perrito">
 
@@ -37,6 +47,25 @@
         </section>
 
         <p class="section_p"> Love u so muchito mi niña hermosa, siempre por y para ti.</p>
+
+        <p class="section_p"> Yo cuando hay una <span class="magic">sorpresa</span> :O</p>
+
+        <p class="section_p"> Me gustaria haber jugado más con las letras...</p>
+
+        <p class="section_p"> Pero no queria dejarte sin nada, ya para la otra :p </p>
+
+        <p class="section_p"> Hay otro detalle más abajo (づ ◕‿◕ )づ</p>
+
+        <nav class="menu-inicio">
+            <a class="boton3d" href="paginas/juego.html">
+                <span class="top">Jugar</span>
+                <span class="bottom"></span>
+            </a>
+            <a class="boton3d" href="paginas/poemario.html">
+                <span class="top">Poemario</span>
+                <span class="bottom"></span>
+            </a>
+        </nav>
     </section>
 
     <section class="section">
@@ -64,78 +93,5 @@
             <p id="resultado"></p>
         </form>
     </section>
-
-    <!-- Pruebas -->
-
-    <button id="btn-menu" aria-label="Abrir música">
-        <img class="img_normal" src="img/icono_cerrado.png" alt="">
-        <img class="img_hover" src="img/icono_abierto.png" alt="">
-    </button>
- 
-    <div id="ventana" role="dialog" aria-label="Música de fondo">
-        <div class="titulo">
-            <span> <strong>Music for my luv</strong> </span>
-        </div>
-        
-        <div class="contenido">
-            <div class="rejilla">
-                <button class="opcion" data-src="music/Message_From_Home.mp3" data-nombre="Broadcast">
-                    <div class="album">
-                        <div class="vinilo"></div>
-                        <img class="portada" src="img/albumBroadcast.jpg" alt="">
-                    </div>
-                    <span class="nombre">Message From Home</span>
-                </button>
-                <button class="opcion" data-src="music/Amor_Amarillo.mp3" data-nombre=" Gustavo Cerati">
-                    <div class="album">
-                        <div class="vinilo"></div>
-                        <img class="portada" src="img/albumCerati.jpg" alt="">
-                    </div>
-                    <span class="nombre">Amor Amarillo</span>
-                </button>
-                <button class="opcion" data-src="music/Take_Me_Home.mp3" data-nombre="Pink Pantheress">
-                    <div class="album">
-                        <div class="vinilo"></div>
-                        <img class="portada" src="img/albumPink.jpg" alt="">
-                    </div>
-                    <span class="nombre">Take Me Home</span>
-                </button>
-                <button class="opcion" data-src="music/Face_To_Face.mp3" data-nombre="Daft Punk">
-                    <div class="album">
-                        <div class="vinilo"></div>
-                        <img class="portada" src="img/albumDaft.jpg" alt="">
-                    </div>
-                    <span class="nombre">Face To Face</span>
-                </button>
-                <button class="opcion" data-src="music/Dead_Weight.mp3" data-nombre="Jack Stauber">
-                    <div class="album">
-                        <div class="vinilo"></div>
-                        <img class="portada" src="img/albumJack.jpg" alt="">
-                    </div>
-                    <span class="nombre">Dead Weight</span>
-                </button>
-                <button class="opcion" data-src="music/Estoy_Azulado.mp3" data-nombre="Soda Stereo">
-                    <div class="album">
-                        <div class="vinilo"></div>
-                        <img class="portada" src="img/albumSoda.jpg" alt="">
-                    </div>
-                    <span class="nombre">Estoy Azulado</span>
-                </button>
-            </div>
-        
-            <div id="estado">Elige un album</div>
-        
-            <div class="controles">
-                <button id="btn-pausa" title="Pausar / Reanudar">⏯</button>
-                <button id="btn-parar" title="Detener">⏹</button>
-                <span>🔈</span>
-                <input type="range" id="volumen" min="0" max="1" step="0.05" value="0.5">
-            </div>
-        </div>
-    </div>
     
-    <audio id="reproductor" loop></audio>
-
-    
-
 </html>

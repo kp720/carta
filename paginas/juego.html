@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nuestro juego</title>
+    <div id="menu-pausa" hidden>
+        <a class="boton3d" href="../index.html">
+            <span class="top">Inicio</span>
+            <span class="bottom"></span>
+        </a>
+        <a class="boton3d" href="poemario.html">
+            <span class="top">Poemario</span>
+            <span class="bottom"></span>
+        </a>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/phaser@4.3.0/dist/phaser.min.js"></script>
+    <link rel="stylesheet" href="../css/boton.css">
+    <style>
+        body { margin: 0; background: #222; height: 100dvh; touch-action: none; }
+
+        /* Aviso cuando el celular está en vertical */
+        #girar { display: none; }
+        @media (orientation: portrait) and (pointer: coarse) {
+            #girar {
+                display: flex; position: fixed; inset: 0; z-index: 10;
+                align-items: center; justify-content: center;
+                background: #222; color: #fff; font: 24px sans-serif; text-align: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div id="girar">Gira tu celular</div>
+    <script src="../js/poemas.js"></script>
+    <script src="../js/juego.js"></script>
+</body>
+</html>

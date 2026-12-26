@@ -6,15 +6,6 @@
     margin: 0;
 }
 
-body{
-    background-color: #fdfd96;
-    min-height: 100vh;
-    margin: auto;
-    color: black;
-    font-family: Verdana, Geneva, Tahoma, sans-serif;
-    text-align: center;
-}
-
 .header{
     display: flex;
     justify-content: center;
@@ -47,130 +38,13 @@ body{
 
 /* Pruebas */
 
-
-/* Icono fijo arriba a la derecha */
-#btn-menu {
-    position: fixed; top: 16px; right: 16px; z-index: 1001;
-    width: 90px; height: 90px;
-    padding: 0; border: none; background: transparent; 
-    cursor: pointer;
-    transition: transform .2s ease, filter .2s ease;
-}
-
-#btn-menu img {
-  position: absolute; inset: 0;
-  width: 100%; height: 100%;
-  object-fit: contain;
-  transition: opacity .3s ease;
-}
-
-/* La segunda imagen empieza invisible */
-#btn-menu .img_hover { opacity: 0; }
-
-/* Al pasar el cursor: aparece la 2ª imagen y se oculta la 1ª */
-#btn-menu:hover .img_hover,#btn-menu.activo .img_hover  { opacity: 1; }
-
-#btn-menu.activo .img_normal, #btn-menu:hover .img_normal { opacity: 0; }
-
-
-/* Ventana flotante */
-#ventana {
-    position: fixed; top: 120px; right: 16px; z-index: 1000;
-    width: 400px; max-width: calc(100% - 32px);
-    background: url("../img/maderaFondo.jpg");
-    box-shadow: 0 10px 30px rgba(0,0,0,.3);
-    transform-origin: top right;
-    transform: scale(.85); opacity: 0; visibility: hidden;
-    transition: transform .2s ease, opacity .2s ease, visibility .2s;
-}
-
-#ventana.abierta { transform: scale(1); opacity: 1; visibility: visible; }
- 
-  /* Barra de título */
-.titulo {
+.menu-inicio {
     display: flex;
-    justify-content: center; 
-    margin: 10px;
-    color: #fff;
-    font-family: 'Courier New', Courier, monospace;
+    justify-content: center;
+    flex-wrap: wrap;   /* en celular se acomodan solos */
+    gap: 24px;
+    margin: 30px 0;
 }
- 
-.contenido { padding: 16px; }
-
-/* Cuadrícula de iconos */
-
-.rejilla { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px; padding-right: 20px; }
-  
-.opcion {
-    display: flex; flex-direction: column; align-items: center; gap: 6px;
-    padding: 14px 6px; border: 2px solid #e3e3ee; border-radius: 12px;
-    background: #fafafe; cursor: pointer; font-size: 13px; color: #333;
-    transition: transform .15s, background .15s;
-}
-
-.opcion .icono { font-size: 32px; }
-.opcion:hover { transform: translateY(-2px); }
-.opcion.sonando { border-color: #00000067; background: #00000067; color: #fff; }
-
-.opcion.sonando .vinilo {
-  transform: translateX(45%);
-  animation: girar 3s linear infinite;
-}
-.opcion.sonando .portada { transform: translateX(-8%); }
-
-@keyframes girar {
-  from { transform: translateX(45%) rotate(0deg); }
-  to   { transform: translateX(45%) rotate(360deg); }
-}
-
-/* Estado y controles */
-#estado { text-align: center; margin: 14px 0 8px; font-size: 14px; color: #ffffff; min-height: 18px; }
-
-.controles { display: flex; align-items: center; gap: 8px; }
-.controles button {
-    width: 38px; height: 38px; border-radius: 50%; border: 1px solid #ccc;
-    background: #fff; font-size: 16px; cursor: pointer;
-}
-
-.controles input[type=range] { flex: 1; }
-
-/* Que el álbum al que apuntas quede por encima de sus vecinos */
-.opcion:hover { z-index: 3; }
-
-.album {
-    position: relative;
-    width: 100%;
-    aspect-ratio: 1;
-}
-
-/* Portada */
-.portada {
-    position: absolute; inset: 0;
-    width: 100%; height: 100%;
-    object-fit: cover;
-    border-radius: 4px;
-    box-shadow: 0 4px 10px rgba(0,0,0,.5);
-    z-index: 2;
-    transition: transform .35s ease;
-}
-
-/* Vinilo dibujado con CSS*/
-.vinilo {
-    position: absolute; top: 4%; left: 4%;
-    width: 92%; height: 92%;
-    border-radius: 50%;
-    background:
-    radial-gradient(circle, #d9a441 0 14%, #111 15% 17%, transparent 18%),
-    repeating-radial-gradient(circle, #1a1a1a 0 2px, #101010 3px 4px);
-    box-shadow: 0 2px 6px rgba(0,0,0,.6);
-    z-index: 1;
-    transition: transform .35s ease;
-}
-
-
-/* Al pasar el cursor: el vinilo sale por la derecha y la portada se mueve un poco */
-.opcion:hover .vinilo  { transform: translateX(45%); }
-.opcion:hover .portada { transform: translateX(-8%); }
 
 /* Formulario*/
 

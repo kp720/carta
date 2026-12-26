@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Poemario</title>
+    <style>
+        body { margin: 0 auto; max-width: 600px; padding: 20px; background: #fff8e1; color: #3b2f2f; font-family: Georgia, serif; text-align: center; }
+        article { background: #fff; border-radius: 12px; padding: 20px; margin: 16px 0; white-space: pre-line; }
+        .bloqueado { opacity: 0.5; }
+        a { color: #b8860b; }
+    </style>
+    <link rel="stylesheet" href="../css/fondo.css">
+    <script src="../js/reproductor.js" defer></script>
+    <link rel="stylesheet" href="../css/boton.css">
+</head>
+<body>
+    <video id="fondo-video" autoplay muted loop playsinline>
+        <source src="../video/fondo.mp4" type="video/mp4">
+    </video>
+    <h1>Poemario</h1>
+    <main id="lista"></main>
+    <a class="boton3d" href="juego.html">
+        <span class="top">Jugar</span>
+        <span class="bottom"></span>
+    </a>
+    <a class="boton3d" href="../index.html">
+        <span class="top">Inicio</span>
+        <span class="bottom"></span>
+    </a>
+
+    <script src="../js/poemas.js"></script>
+    <script>
+        const ganados = poemasGanados();
+        POEMAS.forEach((poema, i) => {
+            const libre = i < ganados;
+            const hoja = document.createElement('article');
+            const titulo = document.createElement('h2');
+            const texto = document.createElement('p');
+            titulo.textContent = libre ? poema.titulo : '🔒';
+            texto.textContent = libre ? poema.texto : 'Gana otra partida para descubrirlo';
+            if (!libre) hoja.className = 'bloqueado';
+            hoja.append(titulo, texto);
+            document.getElementById('lista').append(hoja);
+        });
+    </script>
+</body>
+</html>

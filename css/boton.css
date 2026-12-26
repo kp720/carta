@@ -1,0 +1,45 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@500&display=swap");
+
+.boton3d {
+    display: inline-block; position: relative; isolation: isolate;
+    width: 140px; height: 50px; margin-bottom: 16px;
+    text-decoration: none;
+}
+.boton3d[hidden] { display: none; }
+
+.boton3d .top, .boton3d .bottom, .boton3d::before {
+    border-radius: 7mm; outline: 2px solid rgb(36, 38, 34);
+}
+.boton3d .top {
+    display: flex; align-items: center; justify-content: center;
+    width: 100%; height: 100%; position: relative; overflow: hidden;
+    background: rgb(255, 255, 238); color: rgb(36, 38, 34);
+    font: 500 16px Poppins, sans-serif; transition: .2s;
+}
+.boton3d .bottom {
+    position: absolute; top: 10px; left: 0; width: 100%; height: 100%;
+    background: rgb(229, 229, 199); z-index: -1;
+}
+.boton3d .bottom::before, .boton3d .bottom::after {
+    content: ""; position: absolute; bottom: 0; left: 15%;
+    width: 2px; height: 9px; background: rgb(36, 38, 34);
+}
+.boton3d .bottom::after { left: 85%; }
+.boton3d::before {
+    content: ""; position: absolute; top: 14px; left: -1px;
+    width: calc(100% + 2px); height: 100%;
+    background: rgb(140, 140, 140); z-index: -1;
+}
+.boton3d .top::before {
+    content: ""; position: absolute; left: -20px; width: 15px; height: 100%;
+    background: rgba(0, 0, 0, .1); transform: skewX(30deg); transition: .25s;
+}
+.boton3d:active .top { transform: translateY(10px); }
+.boton3d:active .top::before { left: calc(100% + 20px); }
+
+#menu-pausa {
+    position: fixed; left: 50%; top: 62%; z-index: 5;
+    transform: translateX(-50%);
+    display: flex; gap: 20px;
+}
+#menu-pausa[hidden] { display: none; }
