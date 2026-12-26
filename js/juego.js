@@ -31,7 +31,7 @@ const TIPOS = {
 // Economía: los peces solo salen de los pingüinos (y de vencer enemigos)
 const PECES_INICIALES = 100;
 const PRIMER_PEZ_MS = 4000;   // primera pesca de cada pingüino
-const PESCA_MS = 22000;        // las siguientes
+const PESCA_MS = 18000;        // las siguientes
 const VALOR_PEZ = 50;
 const ARMADO_MS = 10000;
 const RADIO_EXPLOSION = 50;
